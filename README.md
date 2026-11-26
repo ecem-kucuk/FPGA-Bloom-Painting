@@ -38,7 +38,7 @@ The original system consists of six interconnected hardware modules:
 | Flower Region Mapper | Maps pixel coordinates to color-coded regions |
 | Paint Logic | Validates painting operations and tracks game progress |
 
-##Hardware Implementation
+## Hardware Implementation
 
 ### Cursor Controller
 
