@@ -1,9 +1,9 @@
-#Bloom Painting | FPGA-Based Interactive Graphics System
+# Bloom Painting | FPGA-Based Interactive Graphics System
 
 An interactive Color-by-Number painting game designed using **VHDL and FPGA technology**, combining real-time VGA graphics, digital hardware architecture, and user interaction.
 
 
-##Project Overview
+## Project Overview
 
 Bloom Painting is a hardware-based interactive graphics application developed as an Electrical and Electronics Engineering course project at Boğaziçi University.
 
@@ -11,7 +11,7 @@ The system displays a pixel-art flower divided into six color-coded regions on a
 
 The project demonstrates how real-time interactive applications can be implemented through modular digital hardware design.
 
-##Key Features
+## Key Features
 
 - Real-time 640 × 480 VGA graphics
 - 48 × 47 pixel-art image mapping
@@ -25,7 +25,7 @@ The project demonstrates how real-time interactive applications can be implement
 - Automatic game completion detection
 - Modular VHDL architecture
 
-## ⚙️ System Architecture
+## System Architecture
 
 The original system consists of six interconnected hardware modules:
 
